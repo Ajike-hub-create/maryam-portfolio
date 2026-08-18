@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>My Portfolio</title>
+    <script src="https://kit.fontawesome.com/6b0323ea3a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/my logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li> 
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p><span>Virtual Assistant</span></p>
+                <h1>Hi, I`m <span>Salahudeen</span><br>
+                <span>Maryam</span> from Nigeria</h1>
+            </div>
+        </div>
+    </div>
+    <!---------About page Begins here----------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/users-bg.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p class="about-sub-title">I am a detail-oriented Virtual Assistant, CRM Specialist, Social Media Manager, and Airbnb Co-host dedicated to helping businesses stay organized, strengthen customer relationships, and build a strong online presence. I thrive on managing administrative tasks, coordinating daily operations, maintaining CRM systems, creating engaging social media content, and delivering exceptional customer and guest experiences.
+                        With strong organizational, communication, customer service, and problem-solving skills, I am committed to providing reliable and professional support that allows businesses to save time, operate efficiently, and grow successfully. I am adaptable, proactive, and always willing to learn new tools and systems to deliver the best possible results.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">
+                            Skills
+                        </p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li>
+                                <span>Virtual Assistant
+                                </span><br>Administrative & Business Support
+                            </li>
+                            <li>
+                                <span>CRM Specialist
+                                </span><br> Customer & Client Relationship Management
+                            </li>
+                            <li>
+                                <span>Social Media Manager
+                                </span><br>Content Management & Social Media Support
+                            </li>
+                            <li>
+                                <span>Airbnb Co-host
+                                </span><br>Guest Communication & Property Management
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li>
+                                <span>Feb 2023-Present
+                                </span><br>Virtual Assistant ET Freelance
+                            </li>
+                            <li>
+                                <span>Mar 2022- Dec 2022
+                                </span><br> Social Media Manager and Digital Marketing ET Freelance
+                            </li>
+                            <li>
+                                <span>Oct 2021- Feb 2022
+                                </span><br>Administrative Assistant ET Freelance
+                            </li>
+                             <li>
+                                <span>Jan 2020- Sep 2021
+                                </span><br>Assistant Psychological Services Cordinator ET CareMack Hospital
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li>
+                                <span>2022 - 2023
+                                </span><br>Pg.d Criminology and Strategic Studies at ET University of Maiduguri
+                            </li>
+                            <li>
+                                <span>2016-2020
+                                </span><br>B.Sc. (Hons) Psychology ET University of Gashua
+                            </li>
+                            <li>
+                                <span>2026 - in view
+                                </span><br>Digital Marketing ET CCHUB 
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+ <!---------About page Ends here -------------->
+
+ <!---------Services page Begin+s here -------------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <h2>Virtual Assistance</h2>
+                    <p> 
+                        Stay organized and focused on what matters most. I provide reliable virtual assistance, handling administrative tasks, scheduling, email management, data entry, research, and day-to-day business support to help your operations run smoothly and efficiently. 
+                    </p> 
+                    <a href="#">Explore my virtual assistance services</a>
+                </div>
+                <div> 
+                    <i class="fa-solid fa-users-gear"></i> 
+                    <h2>CRM Management</h2> 
+                    <p> 
+                      I help businesses organize and manage customer information, update CRM records, track leads, manage follow-ups, and maintain smooth customer relationships for better business results. 
+                    </p> 
+                    <a href="#">Explore my CRM services</a> 
+                </div>
+                <div> 
+                    <i class="fa-solid fa-hashtag"></i> 
+                    <h2>Social Media Management</h2> 
+                    <p> 
+                        I help businesses maintain a professional online presence through content planning, social media management, audience engagement, and consistent communication across digital platforms. 
+                    </p> 
+                    <a href="#">Explore my social media services</a> 
+                </div>
+                <div> 
+                    <i class="fa-solid fa-house"></i> 
+                    <h2>Airbnb Co-hosting</h2> 
+                    <p> 
+                       I support Airbnb hosts by managing guest communication, coordinating bookings, assisting with check-ins and check-outs, and helping create a smooth and enjoyable guest experience. 
+                    </p> 
+                     <a href="#">Explore my Airbnb co-hosting services</a> 
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---------Services page Ends here -------------->
+
+
+    <!---------My work Portfolio page Beginss here -------------->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.png">
+                    <div class="layer">
+                        <h3>Virtual Assistant Services</h3>
+                        <p>
+                            Helping businesses stay organized and productive through reliable virtual assistance. I manage administrative tasks, email and calendar scheduling, data entry, online research, document organization, and daily business support, allowing clients to focus on what matters most — growing their business.
+                        </p> 
+                        <a href="#">
+                             <i class="fa-solid fa-arrow-up-right-from-square">
+                             </i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.png">
+                    <div class="layer">
+                        <h3>CRM Management</h3>
+                        <p>
+                            Keeping customer relationships organized and effective through professional CRM management. I maintain customer records, manage leads, track follow-ups, update pipelines, and ensure important client information is accurate and easy to access for better customer engagement and business growth.
+                        </p> 
+                        <a href="#">
+                             <i class="fa-solid fa-arrow-up-right-from-square">
+                             </i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.png">
+                    <div class="layer">
+                        <h3>Social Media Management</h3>
+                        <p>
+                            Helping brands build a consistent and engaging online presence. From content planning and social media management to audience engagement and creative content support, I help businesses connect with their audience, strengthen their brand, and grow their digital presence.
+                        </p> 
+                        <a href="#">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-4.png">
+                    <div class="layer">
+                        <h3>Airbnb Co-hosting</h3>
+                        <p>
+                            Providing professional Airbnb co-hosting support to create smooth and memorable guest experiences. I assist with guest communication, booking coordination, check-in and check-out support, and day-to-day property management while helping hosts maintain excellent service and guest satisfaction.
+                        </p> 
+                        <a href="#">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!--------My work-Portfolio page Ends here -------------->
+    
+    <!---------Contact page Begins here -------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p>
+                        <i class="fa-solid fa-paper-plane"></i>
+                        maryam4life11@gmail.com
+                    </p>
+                    <p><i class="fa-solid fa-square-phone"></i>+2347066070165</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/maryam.salahudeen.9/"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://x.com/Maryamdeen01"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/maryamsalahudeen/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://www.instagram.com/the_gracefulstrategist?utm_source=qr&igsh=MXI1ZWJvdGJ3YXBwdQ=="> <i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                    <a href="images/my-cv.pdf" download class="btn btn2">Download Cv</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>    
+        </div>
+        <div class="copyright">
+            <p>
+                Copyright  &copy; 2023 Codewithme 
+                <i class="fa-solid fa-heart"></i>
+            </p>
+        </div>
+    </div>
+    <!---------Contact page Ends here -------------->
+    
+
+    <!---------Javascript page Beginss here -------------->
+
+    <!---------Javascript page for the about section (active tab) -------------->
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <!---------Javascript page for the about section (active tab) end here----------->
+
+    <!---------Javascript for the phone view of the website (responsive)-------------->
+    <script>
+        var sidemeu = document.getElementById("sidemenu");
+
+        function openmenu (){
+            sidemeu.style.right = "0";
+        }
+        function closemenu (){
+            sidemeu.style.right = "-200px";
+        }
+    </script>
+    <!---------Javascript for the phone view of the website ends here------------->
+
+
+
+    <!------Javascript for the contact form message should view on the google sheet also some feautures that tells more on when the contact submit form is clicked it should reset and show a message also the major script for this was gotten from (https://github.com/jamiewilson/form-to-google-sheets) -->
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycby3YaTtxJYq6h4_7gP2BkT3rrsoVTX-hYxCWi_EKnjvgSclj-mST_qYViFvGIx6LAY4/exec';
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+      
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML = "Message sent Successfully"
+                setTimeout(function(){
+                    msg.innerHTML = ""
+                },5000)
+                form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+      </script>
+      <!------Javascript for the contact form on the google sheet ends here-->
+</body>
+</html>
